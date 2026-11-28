@@ -1,8 +1,8 @@
 #+author: conao3
 #+date: <2020-03-20 Fri>
 
-#+html: <p align="center"><img src="docs/assets/banner.png" alt="go-to: Transform data from one format to any other format" width="880"></p>
-#+html: <p align="center"><strong>Transform data from one format to any other format</strong></p>
+#+html: <p align="center"><img src="docs/assets/banner.png" alt="go-to: Unfinished Go CLI experiment for converting data between formats" width="880"></p>
+#+html: <p align="center"><strong>Unfinished Go CLI experiment for converting data between formats</strong></p>
 #+html: <p align="center"><a href="LICENSE"><img src="https://img.shields.io/github/license/conao3/go-to" alt="License"></a> <a href="https://github.com/conao3/go-to/stargazers"><img src="https://img.shields.io/github/stars/conao3/go-to?style=flat" alt="GitHub stars"></a></p>
 #+html: <p align="center"><a href="#description">Description</a> | <a href="#install">Install</a> | <a href="#usage">Usage</a> | <a href="#information">Information</a></p>
 #+html: <h1>go-to</h1>
