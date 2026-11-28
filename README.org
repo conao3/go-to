@@ -1,12 +1,11 @@
 #+author: conao3
 #+date: <2020-03-20 Fri>
 
-[[https://github.com/conao3/go-to][https://raw.githubusercontent.com/conao3/files/master/blob/headers/png/go-to.png]]
-[[https://github.com/conao3/go-to/blob/master/LICENSE][https://img.shields.io/github/license/conao3/go-to.svg?style=flat-square]]
-[[https://github.com/conao3/go-to/releases][https://img.shields.io/github/tag/conao3/go-to.svg?style=flat-square]]
-[[https://github.com/conao3/go-to/actions][https://img.shields.io/badge/patreon-become%20a%20patron-orange.svg?logo=patreon&style=flat-square]]
-[[https://twitter.com/conao_3][https://img.shields.io/badge/twitter-@conao__3-blue.svg?logo=twitter&style=flat-square]]
-[[https://conao3-support.slack.com/join/shared_invite/enQtNjUzMDMxODcyMjE1LWUwMjhiNTU3Yjk3ODIwNzAxMTgwOTkxNmJiN2M4OTZkMWY0NjI4ZTg4MTVlNzcwNDY2ZjVjYmRiZmJjZDU4MDE][https://img.shields.io/badge/chat-on_slack-blue.svg?logo=slack&style=flat-square]]
+#+html: <p align="center"><img src="docs/assets/banner.png" alt="go-to: Transform data from one format to any other format" width="880"></p>
+#+html: <p align="center"><strong>Transform data from one format to any other format</strong></p>
+#+html: <p align="center"><a href="LICENSE"><img src="https://img.shields.io/github/license/conao3/go-to" alt="License"></a> <a href="https://github.com/conao3/go-to/stargazers"><img src="https://img.shields.io/github/stars/conao3/go-to?style=flat" alt="GitHub stars"></a></p>
+#+html: <p align="center"><a href="#description">Description</a> | <a href="#install">Install</a> | <a href="#usage">Usage</a> | <a href="#information">Information</a></p>
+#+html: <h1>go-to</h1>
 
 * Table of Contents
 - [[#description][Description]]
